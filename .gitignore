@@ -1,0 +1,25 @@
+# MATLAB autosave and backup files
+*.asv
+*.m~
+*.autosave
+
+# Compiled / generated files
+*.mex*
+*.p
+*.slxc
+slprj/
+sccprj/
+codegen/
+
+# Simulink cache and temporary files
+*.slx.r*
+*.mdl.r*
+
+# Workspace / data dumps
+*.mat.bak
+octave-workspace
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
